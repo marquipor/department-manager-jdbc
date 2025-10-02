@@ -1,47 +1,30 @@
+# NetBeans build folders
+nbproject/private/
+build/
+dist/
+
 # Compiled class files
 *.class
 
-# Log files
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# JAR files 
 *.jar
-*.war
-*.ear
 
-# IDEs
-# NetBeans
-nbproject/private/
-build/
-nbbuild/
-dist/
-nbdist/
-*.nbattrs
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
 
-# Eclipse
-.project
-.classpath
-.settings/
-
-# IntelliJ IDEA
-.idea/
-*.iml
-*.iws
-out/
-
-# VS Code
-.vscode/
-
-# MySQL / Database
-*.sql
-*.db
-
-# OS generated files
+# OS-specific files
 .DS_Store
 Thumbs.db
+
+# MySQL Connector 
+mysql-connector-java-*.jar
+
+# IDE specific
+*.iml
+*.ipr
+*.iws
+
+# Ignore other generated files
+*.swp
